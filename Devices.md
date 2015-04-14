@@ -1,6 +1,8 @@
 These devices don't work well.
 
 * Nextbooks
+* Kindle Fire
+* Almost all tablets made before 2013
 
 These do:
 
