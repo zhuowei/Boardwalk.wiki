@@ -10,4 +10,4 @@ A: It won't, unfortunately. It uses too many resources. :(
 
 **A: IT LAGS TOO MUCH!!!!11**
 
-Q: Unfortunately current phones are currently slow compared to computers, and Android's Java implementation is also slower than computers' Java versions. Thus, only high-end devices such as the Galaxy S5, running flatgrass maps, are lag-free right now. Other devices and normal maps will be laggy for the time being.
+Q: Unfortunately current phones are currently slow compared to computers, and Android's Java implementation is also slower than computers' Java versions. Thus, only high-end devices such as the Galaxy S6, running flatgrass maps, are lag-free right now. Other devices and normal maps will be laggy for the time being.
