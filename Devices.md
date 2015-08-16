@@ -1,6 +1,7 @@
 These devices don't work well.
 
 * Nextbooks
+* Nexus devices made before 2013 (eg Nexus S, Galaxy)
 * Kindle Fire
 * Almost all tablets made before 2013
 * Galaxy S3 Korean SKT(SHV-E210S) with CM12.1
@@ -14,12 +15,12 @@ These do:
 * Some Galaxy Tabs
 * One Plus One (MP packet issue, who knows why).
 * Nexus 9
+* Nexus 10
+* Nexus 5
+* Nexus 6
+* Nexus 4
 
 Test please:
 
-* Nexus 4
-* Nexus 5
-* Nexus 6
-* Nexus 10
 * Nexus Player
 * Lollipop Device(Reported issue on Lollipop devices)
