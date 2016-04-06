@@ -14,6 +14,9 @@ These do:
 * Shield Tablet
 * Some Galaxy Tabs
 * One Plus One (MP packet issue, who knows why).
+* LG G2 (d802)
+* LG G3
+* LG G4
 * Nexus 9
 * Nexus 10
 * Nexus 5
