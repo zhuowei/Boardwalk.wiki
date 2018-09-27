@@ -4,6 +4,10 @@ READ BEFORE YOU POST:
 
 A: This is a known issue: this is likely caused by a lack of memory on the device: a future version will allow you to convert on a PC or other device with more memory instead. Please do not report duplicates of this issue.
 
+**Q: I have the error "java.util.zip.ZipException"**
+
+A: This is a known issue: it is caused by changes made in Android Nougat and will be fixed in a future version. Please do not report duplicates of this issue. 
+
 **Q: (insert name of server) doesn't work!**
 
 A: It won't, unfortunately. It uses too many resources. :(
